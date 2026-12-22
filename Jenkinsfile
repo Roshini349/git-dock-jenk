@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "1b:5000"
+        REGISTRY = "localhost:5000"
         IMAGE_NAME = "abc-app"
         PYTHON = "C:/Users/Roshini/AppData/Local/Programs/Python/Python313/python.exe"
         DOCKER = "C:/Users/Roshini/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe"
